@@ -1,0 +1,9 @@
+project: savantenvs/openrc
+target: fuzz_deptree
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_deptree/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_deptree
+    libfuzzer: true
+    timeout: 5

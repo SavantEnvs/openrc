@@ -1,0 +1,5 @@
+export rc_parallel="YES"
+rc_need='net dns'
+rc_logger=no # c
+rc_env_allow="*"
+rc_need="localmount"
