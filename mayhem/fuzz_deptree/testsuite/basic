@@ -1,0 +1,13 @@
+rc_deptree_version=1
+depinfo_0_service='a'
+depinfo_0_ineed_0='b'
+depinfo_0_iuse_0='c'
+depinfo_0_iafter_0='d'
+depinfo_0_keyword_0='-docker'
+depinfo_1_service='b'
+depinfo_1_ineed_0='net'
+depinfo_1_ibefore_0='a'
+depinfo_2_service='net'
+depinfo_2_iprovide_0='c'
+depinfo_3_service='localmount'
+depinfo_3_iwant_0='b'
